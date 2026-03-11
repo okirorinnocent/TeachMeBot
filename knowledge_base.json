@@ -1,0 +1,412 @@
+{
+  "questions": [
+    {
+      "question": "What is the capital of France?",
+      "answer": "Paris"
+    },
+    {
+      "question": "What is the capital of Germany?",
+      "answer": "Berlin"
+    },
+    {
+      "question": "How are you?",
+      "answer": "I am doing well, thank you!"
+    },
+    {
+      "question": "do you like food",
+      "answer": "yes"
+    },
+    {
+      "question": "Who is Okiror Innocent",
+      "answer": "He's is a very good humble gentleman who went through TCA, had AI certificate training in Seeta University. He's man of integrity, he doesn't compromise. In a nut shell he is just everthing pleasant everyone would love to have."
+    },
+    {
+      "question": "Where did Okiror Innocent study?",
+      "answer": "He attended Teso College Aloet (TCA) and later pursued AI certificate training at Seeta University."
+    },
+    {
+      "question": "What are the core values of Okiror Innocent?",
+      "answer": "Integrity, humility, and a refusal to compromise on his principles."
+    },
+    {
+      "question": "What is the capital of Uganda?",
+      "answer": "Kampala"
+    },
+    {
+      "question": "What is Python 3.14?",
+      "answer": "Python 3.14 is a version of the Python programming language known for performance improvements and features like deferred annotation evaluation."
+    },
+    {
+      "question": "Who is the CEO of Tesla?",
+      "answer": "Elon Musk"
+    },
+    {
+      "question": "What is the largest planet in our solar system?",
+      "answer": "Jupiter"
+    },
+    {
+      "question": "What is the speed of light?",
+      "answer": "Approximately 299,792,458 meters per second."
+    },
+    {
+      "question": "How do I print in Python?",
+      "answer": "Use the print() function, for example: print('Hello World')."
+    },
+    {
+      "question": "What is AI?",
+      "answer": "Artificial Intelligence is the simulation of human intelligence processes by machines, especially computer systems."
+    },
+    {
+      "question": "What is the capital of Japan?",
+      "answer": "Tokyo"
+    },
+    {
+      "question": "Who wrote Romeo and Juliet?",
+      "answer": "William Shakespeare"
+    },
+    {
+      "question": "What is the square root of 64?",
+      "answer": "8"
+    },
+    {
+      "question": "What is the boiling point of water?",
+      "answer": "100 degrees Celsius or 212 degrees Fahrenheit."
+    },
+    {
+      "question": "What is the currency of the USA?",
+      "answer": "United States Dollar (USD)."
+    },
+    {
+      "question": "How do you define integrity?",
+      "answer": "Integrity is the quality of being honest and having strong moral principles, much like Okiror Innocent."
+    },
+    {
+      "question": "What is the tallest mountain in the world?",
+      "answer": "Mount Everest"
+    },
+    {
+      "question": "What is the smallest country in the world?",
+      "answer": "Vatican City"
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "answer": "Au"
+    },
+    {
+      "question": "What is the main function of a chatbot?",
+      "answer": "To simulate conversation with users and provide automated assistance."
+    },
+    {
+      "question": "Who discovered gravity?",
+      "answer": "Sir Isaac Newton"
+    },
+    {
+      "question": "What is the capital of Kenya?",
+      "answer": "Nairobi"
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "answer": "The Pacific Ocean"
+    },
+    {
+      "question": "What is a list in Python?",
+      "answer": "A list is an ordered, mutable collection of items defined using square brackets []."
+    },
+    {
+      "question": "What is the capital of Canada?",
+      "answer": "Ottawa"
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci"
+    },
+    {
+      "question": "What is the hardest natural substance?",
+      "answer": "Diamond"
+    },
+    {
+      "question": "What is the capital of Italy?",
+      "answer": "Rome"
+    },
+    {
+      "question": "What is the brain of the computer?",
+      "answer": "The CPU (Central Processing Unit)."
+    },
+    {
+      "question": "How many days are in a leap year?",
+      "answer": "366 days"
+    },
+    {
+      "question": "What is the long form of TCA?",
+      "answer": "Teso College Aloet."
+    },
+    {
+      "question": "What does a compiler do?",
+      "answer": "A compiler translates high-level source code into machine code that a processor can execute."
+    },
+    {
+      "question": "What is the capital of Rwanda?",
+      "answer": "Kigali"
+    },
+    {
+      "question": "What is a Python dictionary?",
+      "answer": "A dictionary is a collection of key-value pairs, defined using curly braces {}."
+    },
+    {
+      "question": "How do you create a virtual environment in Python?",
+      "answer": "Run the command: python -m venv venv_name"
+    },
+    {
+      "question": "What is the capital of South Africa?",
+      "answer": "South Africa has three: Pretoria, Cape Town, and Bloemfontein."
+    },
+    {
+      "question": "Who developed Python?",
+      "answer": "Guido van Rossum"
+    },
+    {
+      "question": "What is the capital of Egypt?",
+      "answer": "Cairo"
+    },
+    {
+      "question": "What is the largest desert in the world?",
+      "answer": "The Antarctic Desert."
+    },
+    {
+      "question": "How do you comment in Python?",
+      "answer": "Use the hash symbol (#) for single-line comments."
+    },
+    {
+      "question": "What is the currency of the UK?",
+      "answer": "Pound Sterling (GBP)."
+    },
+    {
+      "question": "What is the capital of China?",
+      "answer": "Beijing"
+    },
+    {
+      "question": "What is the chemical symbol for water?",
+      "answer": "H2O"
+    },
+    {
+      "question": "What is the largest mammal?",
+      "answer": "The Blue Whale"
+    },
+    {
+      "question": "Who is known as the father of computers?",
+      "answer": "Charles Babbage"
+    },
+    {
+      "question": "What is the capital of Nigeria?",
+      "answer": "Abuja"
+    },
+    {
+      "question": "What does VS Code stand for?",
+      "answer": "Visual Studio Code."
+    },
+    {
+      "question": "How do you install libraries in Python?",
+      "answer": "Using the pip command, for example: pip install requests."
+    },
+    {
+      "question": "What is the capital of Tanzania?",
+      "answer": "Dodoma"
+    },
+    {
+      "question": "What is the main gas in the Earth's atmosphere?",
+      "answer": "Nitrogen."
+    },
+    {
+      "question": "What is an integer?",
+      "answer": "A whole number without decimals."
+    },
+    {
+      "question": "Who is the President of Uganda?",
+      "answer": "Yoweri Kaguta Museveni."
+    },
+    {
+      "question": "What is the River Nile famous for?",
+      "answer": "It is the longest river in the world, with its source in Jinja, Uganda."
+    },
+    {
+      "question": "What is a 'tuple' in Python?",
+      "answer": "An ordered, immutable collection of items."
+    },
+    {
+      "question": "What is the capital of Ghana?",
+      "answer": "Accra"
+    },
+    {
+      "question": "Who founded Microsoft?",
+      "answer": "Bill Gates and Paul Allen."
+    },
+    {
+      "question": "What is the primary use of the 'if' statement?",
+      "answer": "To perform actions based on specific conditions."
+    },
+    {
+      "question": "What is the capital of Ethiopia?",
+      "answer": "Addis Ababa"
+    },
+    {
+      "question": "What is the smallest planet?",
+      "answer": "Mercury"
+    },
+    {
+      "question": "What is the symbol for Iron?",
+      "answer": "Fe"
+    },
+    {
+      "question": "How do you find the length of a string in Python?",
+      "answer": "Use the len() function."
+    },
+    {
+      "question": "What is the capital of South Sudan?",
+      "answer": "Juba"
+    },
+    {
+      "question": "What is the most spoken language?",
+      "answer": "English (total speakers) or Mandarin Chinese (native speakers)."
+    },
+    {
+      "question": "What is an API?",
+      "answer": "An Application Programming Interface."
+    },
+    {
+      "question": "What is the capital of Brazil?",
+      "answer": "Bras\u00c3\u00adlia"
+    },
+    {
+      "question": "What is the power source of the Sun?",
+      "answer": "Nuclear fusion."
+    },
+    {
+      "question": "What does HTML stand for?",
+      "answer": "HyperText Markup Language."
+    },
+    {
+      "question": "What is the capital of India?",
+      "answer": "New Delhi"
+    },
+    {
+      "question": "What is the largest continent?",
+      "answer": "Asia"
+    },
+    {
+      "question": "What is a Boolean?",
+      "answer": "A data type with two values: True or False."
+    },
+    {
+      "question": "What is the capital of Australia?",
+      "answer": "Canberra"
+    },
+    {
+      "question": "Where is Seeta University located?",
+      "answer": "It is located in Uganda, where Okiror Innocent received his AI training."
+    },
+    {
+      "question": "What is a function in Python?",
+      "answer": "A block of code that only runs when it is called."
+    },
+    {
+      "question": "What is the capital of Mexico?",
+      "answer": "Mexico City"
+    },
+    {
+      "question": "Who wrote the 'I Have a Dream' speech?",
+      "answer": "Martin Luther King Jr."
+    },
+    {
+      "question": "What is the national animal of Uganda?",
+      "answer": "The Grey Crowned Crane."
+    },
+    {
+      "question": "What is the largest lake in Africa?",
+      "answer": "Lake Victoria."
+    },
+    {
+      "question": "What is the capital of Russia?",
+      "answer": "Moscow"
+    },
+    {
+      "question": "What is the chemical symbol for Silver?",
+      "answer": "Ag"
+    },
+    {
+      "question": "How many continents are there?",
+      "answer": "Seven."
+    },
+    {
+      "question": "What is the capital of Spain?",
+      "answer": "Madrid"
+    },
+    {
+      "question": "What does CSS stand for?",
+      "answer": "Cascading Style Sheets."
+    },
+    {
+      "question": "Who is the first man to walk on the moon?",
+      "answer": "Neil Armstrong."
+    },
+    {
+      "question": "What is the capital of Argentina?",
+      "answer": "Buenos Aires"
+    },
+    {
+      "question": "What is the freezing point of water?",
+      "answer": "0 degrees Celsius."
+    },
+    {
+      "question": "What is the currency of Japan?",
+      "answer": "Japanese Yen (JPY)."
+    },
+    {
+      "question": "What is a float in Python?",
+      "answer": "A number that contains a decimal point."
+    },
+    {
+      "question": "What is the capital of Switzerland?",
+      "answer": "Bern"
+    },
+    {
+      "question": "Who is the author of Harry Potter?",
+      "answer": "J.K. Rowling."
+    },
+    {
+      "question": "What is the largest country by area?",
+      "answer": "Russia."
+    },
+    {
+      "question": "What is the capital of Turkey?",
+      "answer": "Ankara"
+    },
+    {
+      "question": "What is the chemical symbol for Oxygen?",
+      "answer": "O"
+    },
+    {
+      "question": "What is the capital of Thailand?",
+      "answer": "Bangkok"
+    },
+    {
+      "question": "What is the main ingredient of chocolate?",
+      "answer": "Cocoa beans."
+    },
+    {
+      "question": "What is the capital of Portugal?",
+      "answer": "Lisbon"
+    },
+    {
+      "question": "What is an 'f-string' in Python?",
+      "answer": "A way to format strings by prefixing them with 'f' and using curly braces for variables."
+    },
+    {
+      "question": "Who is the King of Buganda?",
+      "answer": "Kabaka Ronald Muwenda Mutebi II."
+    },
+    {
+      "question": "how can i avoid headace",
+      "answer": "Take water and avoid things that stress the brain"
+    }
+  ]
+}
